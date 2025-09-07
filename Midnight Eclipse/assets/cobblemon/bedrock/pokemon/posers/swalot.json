@@ -1,0 +1,53 @@
+{
+    "portraitScale": 1.21,
+    "portraitTranslation": [ 0, 0.6, 0 ],
+    "profileScale": 0.6,
+    "profileTranslation": [ 0, 0.8, 0 ],
+    "animations": {
+      "faint": "q.bedrock_primary('swalot', 'faint', q.curve('one'))",
+      "cry": "q.bedrock_stateful('swalot', 'cry')",
+      "physical": "q.bedrock_stateful('swalot', 'physical')",
+      "special": "q.bedrock_stateful('swalot', 'special')",
+      "status": "q.bedrock_stateful('swalot', 'status')",
+      "howl": "q.bedrock_stateful('swalot', 'special')",
+      "recoil": "q.bedrock_stateful('swalot', 'recoil')"
+    },
+    "poses": {
+      "standing": {
+        "poseName": "standing",
+        "transformTicks": 10,
+        "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+        "isBattle": false,
+        "animations": [
+          "q.look('head')",
+          "q.bedrock('swalot', 'ground_idle')"
+        ]
+      },
+      "battle": {
+        "poseName": "battle_idle",
+        "transformTicks": 10,
+        "poseTypes": ["STAND"],
+        "isBattle": true,
+        "animations": [
+          "q.look('head')",
+          "q.bedrock('swalot', 'battle_idle')"
+        ]
+      },
+      "walking": {
+        "poseName": "walking",
+        "transformTicks": 10,
+        "poseTypes": ["WALK"],
+        "animations": [
+          "q.bedrock('swalot', 'ground_walk')"
+        ]
+      },
+      "sleeping": {
+        "poseName": "sleeping",
+        "transformTicks": 10,
+        "poseTypes": ["SLEEP"],
+        "animations": [
+          "q.bedrock('swalot', 'sleep')"
+        ]
+      }
+    }
+  }

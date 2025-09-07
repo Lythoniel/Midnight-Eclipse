@@ -1,0 +1,88 @@
+{
+    "enabled": true,
+    "neededInstalledMods": [],
+    "neededUninstalledMods": [],
+    "spawns": [
+      {
+        "id": "hatenna-1",
+        "pokemon": "hatenna",
+        "presets": [                
+            "natural",
+            "wild"
+        ],
+        "type": "pokemon",
+        "context": "grounded",
+        "bucket": "uncommon",
+        "level": "8-24",
+        "weight": 3.0,
+        "weightMultiplier": {
+            "multiplier": 1.5,
+            "condition": {
+                "timeRange": "night"
+            }
+        },
+        "condition": {
+            "canSeeSky": true,
+            "biomes": [
+                "#cobblemon:is_magical"
+            ],
+            "isRaining": false
+        },
+        "anticondition": {
+            "biomes": [
+                "#cobblemon:is_arid",
+                "#cobblemon:is_freezing"
+            ]
+        }
+
+      },
+      {
+        "id": "hatenna-2",
+        "pokemon": "hatenna",
+        "presets": [
+            "natural",
+            "wild"
+        ],
+        "type": "pokemon",
+        "context": "grounded",
+        "bucket": "uncommon",
+        "level": "5-25",
+        "weight": 2.0,
+        "weightMultiplier": {
+            "multiplier": 2.0,
+            "condition": {
+                "timeRange": "night"
+            }
+        },
+        "condition": {
+            "canSeeSky": false,
+            "biomes": [
+                "#cobblemon:is_forest"
+            ]
+        },
+        "anticondition": {
+            "structures": [
+                "#minecraft:village"
+            ]
+        }
+      },
+      {
+        "id": "hatenna-3",
+        "pokemon": "hatenna",
+        "presets": [
+            "natural"
+        ],
+        "type": "pokemon",
+        "context": "grounded",
+        "bucket": "rare",
+        "level": "3-21",
+        "weight": 4.0,
+        "condition": {
+            "canSeeSky": true,
+            "biomes": [
+                "#cobblemon:is_floral"
+            ]
+        }
+      }
+    ]
+  }
